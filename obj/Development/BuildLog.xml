@@ -2,33 +2,33 @@
 <BuildLog xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <ProjectInfo>
     <Name>ProyectoFinalGrupo04</Name>
-    <LastWriteTime>2025-09-28T04:59:18.8819045Z</LastWriteTime>
+    <LastWriteTime>2025-09-29T04:46:58.8592693Z</LastWriteTime>
     <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
   </ProjectInfo>
   <LastBuildInfos>
     <ProjectBuildItemInfo>
       <Name>dimProveedor.dtsx</Name>
-      <LastWriteTime>2025-09-26T18:41:54.1149325Z</LastWriteTime>
+      <LastWriteTime>2025-09-29T00:45:08Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
       <Name>dimProducto.dtsx</Name>
-      <LastWriteTime>2025-09-28T05:19:24.9182861Z</LastWriteTime>
+      <LastWriteTime>2025-09-29T04:47:35.2957395Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
       <Name>dimSucursal.dtsx</Name>
-      <LastWriteTime>2025-09-26T18:39:43.5561191Z</LastWriteTime>
+      <LastWriteTime>2025-09-29T00:45:08Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
       <Name>facMovimientoProducto.dtsx</Name>
-      <LastWriteTime>2025-09-26T18:41:55.9586066Z</LastWriteTime>
+      <LastWriteTime>2025-09-29T00:45:08Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
       <Name>OrquestadorCarga.dtsx</Name>
-      <LastWriteTime>2025-09-26T18:42:03.6758081Z</LastWriteTime>
+      <LastWriteTime>2025-09-29T00:45:08Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
   </LastBuildInfos>

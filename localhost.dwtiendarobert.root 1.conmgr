@@ -1,0 +1,14 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="localhost.dwtiendarobert.root 1"
+  DTS:DTSID="{9039C0E3-0C02-400B-BA06-1701AF6CF2F2}"
+  DTS:CreationName="ADO.NET:MySql.Data.MySqlClient.MySqlConnection, MySql.Data, Version=9.4.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="server=localhost;user id=root;database=dwtiendarobert;">
+      <DTS:Password
+        DTS:Name="password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAInLi5/JNt0usAVR57vb+ogAAAAACAAAAAAAQZgAAAAEAACAAAADt1Y6vbeISASvpEgcYGr53jNODKv7y3uPRyjSlGddnVwAAAAAOgAAAAAIAACAAAACh4P40Z+isFoYABtAF300oojAWmY9oTf/ZRAw28B9/qoAAAABhVAMz9tBCh9L0Nt7Q3722Fv56NoKj3UblJdB3QfCpYo4WsHAVnEHB053aj8HyopUBHSvh88F4mInCn1hlEiCxdgInx66xfB+yiaNB1v9uJD4J662NmQfyjWLPdSyc7/Ff7Rt5u8HswUQxTS9ss658XPWOZDWCWV6f0xYSVx1i0EAAAADDWpojZdHhgDHwEdR952lPfImkKWPfonI8HBKY5Abgw9V8sSiynipNkmDLUoxLx7vG8gFF1j+YxagBm5EPvGSz</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
