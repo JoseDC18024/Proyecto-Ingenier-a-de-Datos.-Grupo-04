@@ -1,0 +1,14 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="mysql_dw_64bit.root"
+  DTS:DTSID="{EC07EA12-8111-45B2-81A0-F4A8DEA5BBDA}"
+  DTS:CreationName="ODBC">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="uid=root;Dsn=mysql_dw_64bit;">
+      <DTS:Password
+        DTS:Name="pwd"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAInLi5/JNt0usAVR57vb+ogAAAAACAAAAAAAQZgAAAAEAACAAAAASsOn3sflu4HQHZVnQxRdokL1ehAt/SdkWxmGt4G4ouAAAAAAOgAAAAAIAACAAAADKRhUZ3CfVrKuXk5EFoTNgfJc7GhWjWI+Fq8hXibTFV3AAAABqExyZPs2BzTHF5+B5VCk+8EzDIiqHILd+HMn1r/8dzC+vqMOL8AZiQUMpHFEjxgm/zRCY0AKXD7PnAFcURY1w3YGHrmi07l8M83HEjjPnxJgieYNEx2UKkUsWZAzJnFKbDbiU/H/TjvwM9qtovQFZQAAAAGghk9OAXHm5t77N6zyyc7DUtv1NIMbMGU9qj9h7F+5MFMEmQkREcZBrXAvoZzjStE4iJV+xpYr59a1pXeAHGiM=</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
